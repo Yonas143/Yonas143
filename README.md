@@ -27,6 +27,12 @@ These projects are at different stages. The linked repositories describe what is
 - Connecting startup needs with both capital and practical contributions.
 - Building open-source projects people can inspect, adapt, and improve.
 
+## Join Leake
+
+[Join the waitlist](https://github.com/Yonas143/leake/issues/new?template=waitlist.yml) · [Join the team](https://github.com/Yonas143/leake/issues/new?template=join-team.yml)
+
+Interested in using Leake or helping build it? Share your interests through the public GitHub forms. A GitHub account is required; please leave out private contact details. Team interest does not guarantee a role or compensation.
+
 ## Collaborate
 
 Have an idea, found a bug, or want to contribute? Open an issue in the relevant public repository or submit a focused pull request. For Leake, I’m especially interested in startup onboarding, in-kind contribution models, and community collaboration.
