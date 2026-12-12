@@ -29,9 +29,9 @@ These projects are at different stages. The linked repositories describe what is
 
 ## Join Leake
 
-[Join the waitlist](https://github.com/Yonas143/leake/issues/new?template=waitlist.yml) · [Join the team](https://github.com/Yonas143/leake/issues/new?template=join-team.yml)
+[Join the waitlist](https://leake.vercel.app/join/waitlist) · [Join the team](https://leake.vercel.app/join/team)
 
-Interested in using Leake or helping build it? Share your interests through the public GitHub forms. A GitHub account is required; please leave out private contact details. Team interest does not guarantee a role or compensation.
+Interested in using Leake or helping build it? Share your interests through a short private form. No account or sign-in is required. Team interest does not guarantee a role or compensation.
 
 ## Collaborate
 
