@@ -2,30 +2,23 @@
 
 I build software for commerce, AI tools, and everyday business operations, with a focus on practical products for Ethiopia.
 
-My work spans web and mobile applications, developer tools, restaurant operations, ecommerce, and startup collaboration.
+## Featured: Skydive UI
 
-## Open-source projects and public releases
+**[Try the scoreboard](https://yonas143.github.io/skydive-ui/scoreboard.html)** · [GitHub repo](https://github.com/Yonas143/skydive-ui) · [Release files](https://github.com/Yonas143/skydive-ui/releases/tag/v1.0.0)
 
-| Project | What it does | Current stage |
+An independent skill for Codex, Claude Code, and Cursor. It gives coding agents 32 checks for reviewing user flows and produces a report with evidence, prioritized fixes, and what to retest. The sample scoreboard runs in your browser without an install and uses fictional data.
+
+## More project highlights
+
+| Project | What I built or contributed | Explore |
 | --- | --- | --- |
-| [Inbirr Ecom](https://github.com/Yonas143/inbirr-ecom) | Self-hosted commerce starter with a storefront, admin, and authenticated MCP tools for AI-assisted store management. | Open-source starter; payment and production setup require additional work. |
-| [Inbirr Harness](https://github.com/Yonas143/inbirr-desktop-releases) | Desktop AI workspace with Inbirr account and backend integration. | Public test packages; validation varies by platform. |
-| [Leake](https://github.com/Yonas143/leake) | Matches startup needs with investors and in-kind contributors offering workspace, equipment, services, or expertise. | Early matching engine; registration and collaboration features are planned. |
+| **Zap It** | An Ethiopia-first storefront preview for creators to share downloads, memberships, and ways to support their work. | [Browse the demo storefronts](https://zap-it-lemon.vercel.app/explore) |
+| **Inbirr** | I’m the co-founder and CTO of an AI access platform built for developers and teams in Ethiopia. | [Website](https://inbirr.tech/) · [Desktop test releases](https://github.com/Yonas143/inbirr-desktop-releases) |
+| **Leake** | Open-source software that helps startup hubs coordinate access to desks, equipment, and expert time. | [GitHub](https://github.com/Yonas143/leake) · [Website](https://leake.vercel.app/) |
+| **Inbirr Ecom** | A self-hosted commerce starter with a storefront, an admin dashboard, and authenticated MCP tools for store management. | [GitHub](https://github.com/Yonas143/inbirr-ecom) |
+| **Deresegn AI** | Contributed receipt-photo persistence and Telegram receipt search, plus deployment and contributor setup. | [My fork](https://github.com/Yonas143/Deresegn-ai) · [Merged upstream PR](https://github.com/yoniapp/Deresegn-ai/pull/1) |
 
-## More product work
-
-- **Inbirr** — AI access, developer services, and commerce tools.
-- **Guaro** — restaurant ordering, staff workflows, and payment verification workflows.
-- **Enat** — storefront and product catalog experiences.
-- **1PRO Towing** — customer and driver mobile app work for towing services.
-
-These projects are at different stages. The linked repositories describe what is available today; this list does not imply every product or integration has launched.
-
-## What I’m working toward
-
-- Making useful AI and business tools more accessible.
-- Connecting startup needs with both capital and practical contributions.
-- Building open-source projects people can inspect, adapt, and improve.
+I’ve also worked on restaurant staff and payment workflows for **Guaro**, storefront and catalog experiences for **Enat**, and customer and driver apps for **1PRO Towing**.
 
 ## Join Leake
 
